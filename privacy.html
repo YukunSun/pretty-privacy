@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>pretty Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy policy for pretty, a Chrome extension for formatting user-provided JSON and SQL locally."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1018;
+        --surface: #111927;
+        --line: #263449;
+        --text: #e8edf5;
+        --muted: #9aa8bd;
+        --accent: #35d5e5;
+        --purple: #8b5cf6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 86% 12%, rgba(53, 213, 229, 0.16), transparent 26%),
+          radial-gradient(circle at 12% 88%, rgba(139, 92, 246, 0.18), transparent 28%),
+          var(--bg);
+        color: var(--text);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        line-height: 1.65;
+      }
+
+      main {
+        width: min(920px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 48px 0 72px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 34px;
+      }
+
+      .mark {
+        display: grid;
+        width: 48px;
+        height: 48px;
+        place-items: center;
+        border-radius: 10px;
+        background: linear-gradient(135deg, var(--purple), var(--accent));
+        color: white;
+        font-size: 30px;
+        font-weight: 800;
+      }
+
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+
+      h1 {
+        font-size: 34px;
+        letter-spacing: 0;
+        line-height: 1.1;
+      }
+
+      .tagline {
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 15px;
+        font-weight: 650;
+      }
+
+      article {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: rgba(17, 25, 39, 0.9);
+        padding: 30px;
+      }
+
+      h2 {
+        margin-top: 28px;
+        margin-bottom: 10px;
+        font-size: 19px;
+      }
+
+      h2:first-child {
+        margin-top: 0;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      p + p {
+        margin-top: 12px;
+      }
+
+      ul {
+        margin: 10px 0 0;
+        padding-left: 22px;
+      }
+
+      code {
+        border: 1px solid rgba(140, 154, 175, 0.22);
+        border-radius: 5px;
+        background: rgba(8, 16, 25, 0.7);
+        padding: 1px 5px;
+        color: var(--text);
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 0.95em;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .effective {
+        margin-bottom: 22px;
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      footer {
+        margin-top: 22px;
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark">p</div>
+        <div>
+          <h1>pretty Privacy Policy</h1>
+          <p class="tagline">developer clipboard workspace</p>
+        </div>
+      </header>
+
+      <article>
+        <p class="effective">Effective date: May 20, 2026</p>
+
+        <h2>Overview</h2>
+        <p>
+          pretty is a Chrome extension with a single purpose: formatting
+          user-provided JSON and SQL text in a local side-by-side workspace.
+        </p>
+
+        <h2>Data handled by pretty</h2>
+        <p>pretty may handle the following user-provided content:</p>
+        <ul>
+          <li>Text selected by the user on the current browser page.</li>
+          <li>Clipboard text, only when the user opens pretty without selecting text.</li>
+          <li>Temporary local formatting task data used to open the pretty workspace.</li>
+        </ul>
+        <p>
+          This data may include JSON, SQL, or other text that the user explicitly
+          chooses to format.
+        </p>
+
+        <h2>How the data is used</h2>
+        <p>pretty uses selected text or clipboard text only to:</p>
+        <ul>
+          <li>Detect whether the content is JSON or SQL.</li>
+          <li>Format the content locally in the browser.</li>
+          <li>Display the original and formatted content in the extension workspace.</li>
+          <li>Let the user copy the original or formatted result.</li>
+        </ul>
+
+        <h2>Data storage</h2>
+        <p>
+          pretty stores formatting task data temporarily in <code>chrome.storage.local</code>
+          so the background service worker can pass content to the formatter workspace page.
+        </p>
+        <p>
+          The data is stored locally in the user's browser. pretty does not create user
+          accounts and does not sync this data to any developer-controlled server.
+        </p>
+
+        <h2>Data sharing</h2>
+        <p>
+          pretty does not sell, share, transmit, or transfer selected text, clipboard
+          content, formatted content, or browsing data to the developer or to any third party.
+        </p>
+        <p>
+          pretty does not use analytics, advertising SDKs, tracking pixels, or remote
+          logging services.
+        </p>
+
+        <h2>Clipboard access</h2>
+        <p>
+          pretty reads clipboard text only after a user action: when the user opens the
+          browser context menu and chooses pretty without selecting text.
+        </p>
+        <p>
+          Clipboard content is processed locally and is used only to determine whether it
+          contains JSON or SQL that can be formatted.
+        </p>
+
+        <h2>Page access</h2>
+        <p>
+          pretty uses temporary access to the active tab only after the user chooses pretty
+          from the context menu. This access is used to read the current selected text.
+          pretty does not modify web pages and does not collect unrelated page content.
+        </p>
+
+        <h2>Limited Use disclosure</h2>
+        <p>
+          pretty's use of information complies with the Chrome Web Store User Data Policy,
+          including the Limited Use requirements. User data is used only to provide the
+          extension's single purpose and user-facing formatting features.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For privacy questions, contact the developer through the Chrome Web Store support
+          channel or the project's public support page.
+        </p>
+      </article>
+
+      <footer>pretty · developer clipboard workspace</footer>
+    </main>
+  </body>
+</html>

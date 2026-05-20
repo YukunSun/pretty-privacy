@@ -1,0 +1,12 @@
+.DS_Store
+__MACOSX/
+
+# Keep this public repo clean. The private extension source and release package
+# should not be published from this privacy-policy repository.
+plugin-chrome/
+dist/
+
+# Local copies from the private project are not needed for GitHub Pages.
+PRIVACY.md
+README.zh-CN.md
+pretty-site/
